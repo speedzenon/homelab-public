@@ -37,7 +37,7 @@ jobs:
       - name: Install OpenTofu
         run: |
           # renovate: datasource=github-releases depName=opentofu/opentofu
-          TOFU_VERSION="1.13.10"
+          TOFU_VERSION="1.13.11"
           base="https://github.com/opentofu/opentofu/releases/download/v${TOFU_VERSION}"
           zip="tofu_${TOFU_VERSION}_linux_amd64.zip"
           cd "$RUNNER_TEMP"
@@ -77,7 +77,7 @@ jobs:
       - name: Install OpenTofu
         run: |
           # renovate: datasource=github-releases depName=opentofu/opentofu
-          TOFU_VERSION="1.13.10"
+          TOFU_VERSION="1.13.11"
           base="https://github.com/opentofu/opentofu/releases/download/v${TOFU_VERSION}"
           zip="tofu_${TOFU_VERSION}_linux_amd64.zip"
           cd "$RUNNER_TEMP"
